@@ -5,28 +5,68 @@
 
 <article lang="en">
 <articleinfo>
-    <title>Diagnostic quick start guide</title>
-    <date>2017-09-19</date>
-    <author>
-        <firstname>"security made in Lëtzebuerg" (SMILE) g.i.e.</firstname>
-    </author>
-    <authorinitials>"</authorinitials>
-<revhistory><revision><revnumber>0.1</revnumber><date>2017-09-19</date><authorinitials>"</authorinitials></revision></revhistory>
+    <date>2017-09-20</date>
 </articleinfo>
-<section id="introduction">
+<section id="_diagnostic_quick_start_guide">
+<title>Diagnostic quick start guide</title>
+<simpara>"security made in Lëtzebuerg" (SMILE) g.i.e.
+:Date: 2017-09-19
+:Revision:  0.1
+:description: Diagnotic Quick start
+:keywords: diagnostic,
+:doctype: article
+:compat-mode!:
+:page-layout!:
+:toc: left
+:toclevels: 2
+:sectanchors:
+:sectlinks:
+:sectnums:
+:linkattrs:
+:webfonts!:
+:icons: font
+:source-highlighter: coderay
+:source-language: asciidoc
+:experimental:
+:stem:
+:idprefix:
+:idseparator: -
+:ast: &ast;
+:endash: &#8211;
+:y: icon:check[role="green"]
+:n: icon:times[role="red"]
+:c: icon:file-text-o[role="blue"]
+:table-caption!:
+:example-caption!:
+:figure-caption!:
+:imagesdir: images
+:includedir: _includes
+:underscore: _
+:adp: AsciiDoc Python
+:adr: Asciidoctor</simpara>
+<section id="_introduction">
 <title>Introduction</title>
 <simpara><emphasis role="strong">Diagnostic</emphasis> is an open source web-browser based application designed to help organizations assessing their level of security regarding to <emphasis role="strong">information security most common threats and vulnerabilities</emphasis>.</simpara>
 <simpara>The purpose of this document is to help users getting started quickly with Diagnostic through a <emphasis role="strong">ready-to-use virtual machine</emphasis> intended to be imported directly in <emphasis role="strong">your favorite virtualization tool</emphasis>.</simpara>
-<section id="other_documents">
+<section id="_other_documents">
 <title>Other documents</title>
 <note>
-<simpara>Here would you find further Diagnostic related documentation :
-* <ulink url="/tech-guide"><emphasis role="strong">Technical guide</emphasis></ulink>: Components installation walkthrough and troubleshoot section
-* <ulink url="/user-guide"><emphasis role="strong">User guide</emphasis></ulink>: Complete Diagnostic available functionalities documentation</simpara>
+<itemizedlist><title>Here would you find further Diagnostic related documentation :</title>
+<listitem>
+<simpara>
+<ulink url="/tech-guide"><emphasis role="strong">Technical guide</emphasis></ulink>: Components installation walkthrough and troubleshoot section
+</simpara>
+</listitem>
+<listitem>
+<simpara>
+<ulink url="/user-guide"><emphasis role="strong">User guide</emphasis></ulink>: Complete Diagnostic available functionalities documentation
+</simpara>
+</listitem>
+</itemizedlist>
 </note>
 </section>
 </section>
-<section id="quick_start">
+<section id="_quick_start">
 <title>Quick start</title>
 <itemizedlist><title>To get started quickly you can either:</title>
 <listitem>
@@ -40,137 +80,12 @@ Make use of the <emphasis role="strong">installation scripts</emphasis> provided
 </simpara>
 </listitem>
 </itemizedlist>
-<section id="using_the_virtual_machine">
+<section id="_using_the_virtual_machine">
 <title>Using the Virtual Machine</title>
-<simpara>The aforementioned virtual machine has already been setup and provisioned with all application component in an Ubuntu Server XX.XX environment.</simpara>
-<simpara>You can then import <emphasis role="strong">VM_Diagnostic.ova</emphasis> file in a virtualization tool which in our case will be VirtualBox.</simpara>
-<section id="virtual_machine_import">
-<title>Virtual machine import</title>
-<simpara>( File &#8594; Import Appliance )</simpara>
-<simpara><inlinemediaobject>
-  <imageobject>
-  <imagedata fileref="images/QS01_import.PNG"/>
-  </imageobject>
-  <textobject><phrase>QS01_import.PNG</phrase></textobject>
-</inlinemediaobject></simpara>
-<simpara><inlinemediaobject>
-  <imageobject>
-  <imagedata fileref="images/QS02.PNG"/>
-  </imageobject>
-  <textobject><phrase>QS02.PNG</phrase></textobject>
-</inlinemediaobject></simpara>
-<simpara><inlinemediaobject>
-  <imageobject>
-  <imagedata fileref="images/QS03.PNG"/>
-  </imageobject>
-  <textobject><phrase>QS03.PNG</phrase></textobject>
-</inlinemediaobject></simpara>
-<simpara><inlinemediaobject>
-  <imageobject>
-  <imagedata fileref="images/QS04.PNG"/>
-  </imageobject>
-  <textobject><phrase>QS04.PNG</phrase></textobject>
-</inlinemediaobject></simpara>
 </section>
-<section id="virtualbox_configuration">
-<title>VirtualBox configuration</title>
-<simpara>When successfully imported the virtual machine, you now need to setup a Host Only Network Adapter for it in VirtualBox</simpara>
-<simpara>( File &#8594; Preferences &#8594; Network )</simpara>
-<simpara><inlinemediaobject>
-  <imageobject>
-  <imagedata fileref="images/QS061.PNG"/>
-  </imageobject>
-  <textobject><phrase>QS061.PNG</phrase></textobject>
-</inlinemediaobject></simpara>
-<simpara>And configure it like the following</simpara>
-<simpara><inlinemediaobject>
-  <imageobject>
-  <imagedata fileref="images/QS07.PNG"/>
-  </imageobject>
-  <textobject><phrase>QS07.PNG</phrase></textobject>
-</inlinemediaobject></simpara>
-<simpara><inlinemediaobject>
-  <imageobject>
-  <imagedata fileref="images/QS08.PNG"/>
-  </imageobject>
-  <textobject><phrase>QS08.PNG</phrase></textobject>
-</inlinemediaobject></simpara>
-<simpara>Click OK and you should see it in the list</simpara>
-<simpara><inlinemediaobject>
-  <imageobject>
-  <imagedata fileref="images/QS06.PNG"/>
-  </imageobject>
-  <textobject><phrase>QS06.PNG</phrase></textobject>
-</inlinemediaobject></simpara>
-<simpara>Then you have to tell VirtualBox that the machine you just imported have to use the Host Only Network Adapter</simpara>
-<simpara><inlinemediaobject>
-  <imageobject>
-  <imagedata fileref="images/QS09.PNG"/>
-  </imageobject>
-  <textobject><phrase>QS09.PNG</phrase></textobject>
-</inlinemediaobject></simpara>
-<simpara>Go to Network tab</simpara>
-<simpara><inlinemediaobject>
-  <imageobject>
-  <imagedata fileref="images/QS10.PNG"/>
-  </imageobject>
-  <textobject><phrase>QS10.PNG</phrase></textobject>
-</inlinemediaobject></simpara>
-<simpara>And select Adapter 2 and fill like the following</simpara>
-<simpara><inlinemediaobject>
-  <imageobject>
-  <imagedata fileref="images/QS11.PNG"/>
-  </imageobject>
-  <textobject><phrase>QS11.PNG</phrase></textobject>
-</inlinemediaobject></simpara>
-<simpara>Make sure everything is correctly set</simpara>
-<simpara><inlinemediaobject>
-  <imageobject>
-  <imagedata fileref="images/QS05.PNG"/>
-  </imageobject>
-  <textobject><phrase>QS05.PNG</phrase></textobject>
-</inlinemediaobject></simpara>
-<simpara>And run the virtual machine. You know you are go to go when seeing that screen:</simpara>
-<simpara><inlinemediaobject>
-  <imageobject>
-  <imagedata fileref="images/QS12.PNG"/>
-  </imageobject>
-  <textobject><phrase>QS12.PNG</phrase></textobject>
-</inlinemediaobject></simpara>
-</section>
-<section id="access_your_diagnostic_application">
-<title>Access your Diagnostic application</title>
-<simpara>Open your favorite browser and type in: <ulink url="http://10.0.0.101">http://10.0.0.101</ulink></simpara>
-</section>
-<section id="default_machine_credentials">
-<title>Default machine credentials</title>
-<itemizedlist><title>As provided already configured, here are the different (login:password) used for each service/application:</title>
-<listitem>
-<simpara>
-Diagnostic application: (<ulink url="mailto:diagnostic@cases.lu">diagnostic@cases.lu</ulink>:Diagnostic1!)
-</simpara>
-</listitem>
-<listitem>
-<simpara>
-Virtual machine user: (diagnostic:diagnostic)
-</simpara>
-</listitem>
-<listitem>
-<simpara>
-Mysql root user: (root:GENERATEDPASSWORD)
-</simpara>
-</listitem>
-<listitem>
-<simpara>
-Mysql diagnostic user: (diagnostic:GENERATEDPASSWORD)
-</simpara>
-</listitem>
-</itemizedlist>
-</section>
-</section>
-<section id="using_the_installation_scripts">
+<section id="_using_the_installation_scripts">
 <title>Using the installation scripts</title>
-<simpara>In case you want to install the Diagnostic application on a Ubuntu or Debian distribution you may found useful</simpara>
+</section>
 </section>
 </section>
 </article>
