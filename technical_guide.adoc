@@ -82,7 +82,7 @@ ___
 
 === Troubleshoot
 
-===== - Language
+==== - Language
 #TODO not right placeholder
 Diagnostic application is available in both french and english. Find the *%%LANG%%* field in
 ----
@@ -90,7 +90,7 @@ Diagnostic application is available in both french and english. Find the *%%LANG
 ----
 and replace by either *"en_EN"* or *"fr_FR"*
 
-===== - 403 Forbidden
+==== - 403 Forbidden
 
 You may have cloned the repository outside the casual `/var/www/` directory and then change group owner of the directory. Set up adequate access rights by using :
 ----
@@ -99,7 +99,7 @@ sudo chmod 2750 ../ROOT_DIRECTORY
 sudo chmod 2770 ../ROOT_DIRECTORY/data
 ----
 
-===== - Accessing the application from host
+==== - Accessing the application from host
 
 If you try to access the application over the network, just set up your virtual host accordingly and don't forget to disable default web application by using :
 ----
