@@ -1,4 +1,4 @@
-= Diagnostic quick start guide
+== Diagnostic quick start guide
 "security made in Lëtzebuerg" (SMILE) g.i.e.
 :Date: 2017-09-19
 :Revision:  0.1
@@ -35,31 +35,31 @@
 :adp: AsciiDoc Python
 :adr: Asciidoctor
 
-== Introduction
+=== Introduction
 
 *Diagnostic* is an open source web-browser based application designed to help organizations assessing their level of security regarding to *information security most common threats and vulnerabilities*.
 
 The purpose of this document is to help users getting started quickly with Diagnostic through a *ready-to-use virtual machine* intended to be imported directly in *your favorite virtualization tool*.
 
-=== Other documents
+==== Other documents
 
 [NOTE]
 ===============
-Here would you find further Diagnostic related documentation :
+.Here would you find further Diagnostic related documentation :
 * link:/tech-guide[*Technical guide*]: Components installation walkthrough and troubleshoot section
 * link:/user-guide[*User guide*]: Complete Diagnostic available functionalities documentation
 ===============
 
-== Quick start
+=== Quick start
 
 .To get started quickly you can either:
 * Download link:ovaFile[*VM_Diagnostic.ova*] ready-to-use virtual machine file which can be imported directly into a virtualization tool
 * Make use of the *installation scripts* provided in the link:repoLink[*Diagnostic repository*]
 
-=== Using the Virtual Machine
+==== Using the Virtual Machine
 
 include::{includedir}/virtual_machine.adoc[]
 
-=== Using the installation scripts
+==== Using the installation scripts
 
 include::{includedir}/installation_scripts.adoc[]

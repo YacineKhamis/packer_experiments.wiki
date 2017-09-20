@@ -2,7 +2,7 @@ The aforementioned virtual machine has already been setup and provisioned with a
 
 You can then import *VM_Diagnostic.ova* file in a virtualization tool which in our case will be VirtualBox.
 
-==== Virtual machine import
+===== Virtual machine import
 
 ( File -> Import Appliance )
 
@@ -14,7 +14,7 @@ image:QS03.PNG[]
 
 image:QS04.PNG[]
 
-==== VirtualBox configuration
+===== VirtualBox configuration
 
 When successfully imported the virtual machine, you now need to setup a Host Only Network Adapter for it in VirtualBox
 
@@ -46,17 +46,17 @@ image:QS11.PNG[]
 
 Make sure everything is correctly set
 
-image:QS05.PNG[]
+image:QS05.PNG[link="/images/QS05.PNG"]
 
-And run the virtual machine. You know you are go to go when seeing that screen:
+And run the virtual machine. You know you are good to go when seeing that screen:
 
 image:QS12.PNG[]
 
-==== Access your Diagnostic application
+===== Access your Diagnostic application
 
 Open your favorite browser and type in: http://10.0.0.101
 
-==== Default machine credentials
+===== Default machine credentials
 
 .As provided already configured, here are the different (login:password) used for each service/application:
 * Diagnostic application: (diagnostic@cases.lu:Diagnostic1!)
