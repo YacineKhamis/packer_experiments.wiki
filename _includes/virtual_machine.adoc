@@ -1,0 +1,65 @@
+The aforementioned virtual machine has already been setup and provisioned with all application component in an Ubuntu Server XX.XX environment.
+
+You can then import *VM_Diagnostic.ova* file in a virtualization tool which in our case will be VirtualBox.
+
+==== Virtual machine import
+
+( File -> Import Appliance )
+
+image:QS01_import.PNG[]
+
+image:QS02.PNG[]
+
+image:QS03.PNG[]
+
+image:QS04.PNG[]
+
+==== VirtualBox configuration
+
+When successfully imported the virtual machine, you now need to setup a Host Only Network Adapter for it in VirtualBox
+
+( File -> Preferences -> Network )
+
+image:QS061.PNG[]
+
+And configure it like the following
+
+image:QS07.PNG[]
+
+image:QS08.PNG[]
+
+Click OK and you should see it in the list
+
+image:QS06.PNG[]
+
+Then you have to tell VirtualBox that the machine you just imported have to use the Host Only Network Adapter
+
+image:QS09.PNG[]
+
+Go to Network tab
+
+image:QS10.PNG[]
+
+And select Adapter 2 and fill like the following
+
+image:QS11.PNG[]
+
+Make sure everything is correctly set
+
+image:QS05.PNG[]
+
+And run the virtual machine. You know you are go to go when seeing that screen:
+
+image:QS12.PNG[]
+
+==== Access your Diagnostic application
+
+Open your favorite browser and type in: http://10.0.0.101
+
+==== Default machine credentials
+
+.As provided already configured, here are the different (login:password) used for each service/application:
+* Diagnostic application: (diagnostic@cases.lu:Diagnostic1!)
+* Virtual machine user: (diagnostic:diagnostic)
+* Mysql root user: (root:GENERATEDPASSWORD)
+* Mysql diagnostic user: (diagnostic:GENERATEDPASSWORD)

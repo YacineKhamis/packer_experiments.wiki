@@ -1,0 +1,1 @@
+In case you want to install the Diagnostic application on a Ubuntu or Debian distribution you may found useful 
