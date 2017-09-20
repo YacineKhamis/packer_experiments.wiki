@@ -1,17 +1,6 @@
 Diagnostic quick start guide
 ============================
 
-"security made in Lëtzebuerg" (SMILE) g.i.e. :Date: 2017-09-19
-:Revision: 0.1 :description: Diagnotic Quick start :keywords:
-diagnostic, :doctype: article :compat-mode!: :page-layout!: :toc: left
-:toclevels: 2 :sectanchors: :sectlinks: :sectnums: :linkattrs:
-:webfonts!: :icons: font :source-highlighter: coderay :source-language:
-asciidoc :experimental: :stem: :idprefix: :idseparator: - :ast: AST
-:endash: – :y: icon:check\[role="green"\] :n: icon:times\[role="red"\]
-:c: icon:file-text-o\[role="blue"\] :table-caption!: :example-caption!:
-:figure-caption!: :imagesdir: images :includedir: \_includes
-:underscore: \_ :adp: AsciiDoc Python :adr: Asciidoctor
-
 Introduction
 ------------
 
@@ -45,4 +34,94 @@ Quick start
 
 ### Using the Virtual Machine
 
+The aforementioned virtual machine has already been setup and
+provisioned with all application component in an Ubuntu Server XX.XX
+environment.
+
+You can then import **VM\_Diagnostic.ova** file in a virtualization tool
+which in our case will be VirtualBox.
+
+#### Virtual machine import
+
+( File → Import Appliance )
+
+![QS01\_import.PNG](images/QS01_import.PNG)
+
+![QS02.PNG](images/QS02.PNG)
+
+![QS03.PNG](images/QS03.PNG)
+
+![QS04.PNG](images/QS04.PNG)
+
+#### VirtualBox configuration
+
+When successfully imported the virtual machine, you now need to setup a
+Host Only Network Adapter for it in VirtualBox
+
+( File → Preferences → Network )
+
+![QS061.PNG](images/QS061.PNG)
+
+And configure it like the following
+
+![QS07.PNG](images/QS07.PNG)
+
+![QS08.PNG](images/QS08.PNG)
+
+Click OK and you should see it in the list
+
+![QS06.PNG](images/QS06.PNG)
+
+Then you have to tell VirtualBox that the machine you just imported have
+to use the Host Only Network Adapter
+
+![QS09.PNG](images/QS09.PNG)
+
+Go to Network tab
+
+![QS10.PNG](images/QS10.PNG)
+
+And select Adapter 2 and fill like the following
+
+![QS11.PNG](images/QS11.PNG)
+
+Make sure everything is correctly set
+
+![QS05.PNG](images/QS05.PNG)
+
+And run the virtual machine. You know you are good to go when seeing
+that screen:
+
+![QS12.PNG](images/QS12.PNG)
+
+#### Access your Diagnostic application
+
+Open your favorite browser and type in: <http://10.0.0.101>
+
+#### Default machine credentials
+
+-   Diagnostic application: (<diagnostic@cases.lu>:Diagnostic1!)
+
+-   Virtual machine user: (diagnostic:diagnostic)
+
+-   Mysql root user: (root:GENERATEDPASSWORD)
+
+-   Mysql diagnostic user: (diagnostic:GENERATEDPASSWORD)
+
 ### Using the installation scripts
+
+In case you want to install the Diagnostic application on a Ubuntu or
+Debian distribution you may use the provided installation scripts.
+
+Simply run the following commands
+
+    git clone gitrepo.git
+    cd repository
+    ./install.sh
+
+Provide the script the information it needs when it asks (e.g mysql
+user:password )
+
+You are good to go after seeing that screen :
+
+imgInstallSuccessful
