@@ -4,24 +4,25 @@ Diagnostic quick start guide
 Introduction
 ------------
 
-**Diagnostic** is an open source web-browser based application designed
-to help organizations assessing their level of security regarding to
-**information security most common threats and vulnerabilities**.
+Your organization processes sensitive data every day. As a manager, you
+have an obligation to establish specific security procedures
+(behavioral, organizational and technical) to protect this data.
+Moreover, these procedures must address the fundamental principles of
+necessity and proportionality. Identifying the best measures and
+defining the level of effectiveness required for each measure is a
+highly complex task. The CASES Diagnostic supports you in this process.
 
-The purpose of this document is to help users getting started quickly
-with Diagnostic through a **ready-to-use virtual machine** intended to
-be imported directly in **your favorite virtualization tool**.
+HOW? Using the dedicated questionnaire, this tool will help you : +
+Identify vulnerabilities. + Evaluate the security level of information
+systems. + Issue recommendations.
 
 ### Other documents
 
-> **Note**
->
-> -   [**Technical guide**](/tech-guide): Components installation
->     walkthrough and troubleshoot section
->
-> -   [**User guide**](/user-guide): Complete Diagnostic available
->     functionalities documentation
->
+Here would you find further Diagnostic related documentation : \*
+[**Technical guide**](/tech-guide): Components installation walkthrough
+and troubleshoot section \* [**User guide**](/user-guide): Complete
+Diagnostic available functionalities documentation
+
 Quick start
 -----------
 
@@ -35,7 +36,7 @@ Quick start
 ### Using the Virtual Machine
 
 The aforementioned virtual machine has already been setup and
-provisioned with all application component in an Ubuntu Server XX.XX
+provisioned with all application component in an Ubuntu Server 17.04
 environment.
 
 You can then import **VM\_Diagnostic.ova** file in a virtualization tool

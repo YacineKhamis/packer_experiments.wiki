@@ -1,4 +1,4 @@
-The aforementioned virtual machine has already been setup and provisioned with all application component in an Ubuntu Server XX.XX environment.
+The aforementioned virtual machine has already been setup and provisioned with all application component in an Ubuntu Server 17.04 environment.
 
 You can then import *VM_Diagnostic.ova* file in a virtualization tool which in our case will be VirtualBox.
 

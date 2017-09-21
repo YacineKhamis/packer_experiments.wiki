@@ -5,35 +5,40 @@
 
 <article lang="en">
 <articleinfo>
-    <date>2017-09-20</date>
+    <date>2017-09-21</date>
 </articleinfo>
 <section id="_diagnostic_technical_guide">
 <title>Diagnostic Technical guide</title>
-<simpara>This document describes each step you have to go through in order to get an operational Diagnostic application running.</simpara>
+<simpara><emphasis role="strong">Diagnostic</emphasis> is an open source web-browser based application designed to help organizations assessing their level of security regarding to <emphasis role="strong">information security most common threats and vulnerabilities</emphasis>.</simpara>
+<simpara>The purpose of this document is to describe each step you have to go through in order to get an operational Diagnostic application running.</simpara>
 <section id="_components">
 <title>Components</title>
 <section id="_php">
 <title>PHP</title>
 <simpara>Install <emphasis role="strong">php7.0</emphasis> and following extensions :</simpara>
-<screen>* *libapache2-mod-php7.0*
-* *php7.0-mcrypt*
-* *php7.0-mysql*
-* *php7.0-zip*
-* *php-xml*</screen>
+<screen>sudo apt-get install libapache2-mod-php7.0 php7.0-mcrypt php7.0-mysql php7.0-zip php-xml</screen>
 </section>
 <section id="_apache">
 <title>APACHE</title>
 <simpara>Install <emphasis role="strong">apache2</emphasis> and enable following modules :</simpara>
-<screen>* *rewrite*</screen>
+<screen>sudo apt-get insall apache2
+sudo a2enmod rewrite</screen>
 </section>
 <section id="_composer">
 <title>COMPOSER</title>
 <simpara>Install <emphasis role="strong">composer</emphasis> and use it in the root directory to download all dependencies
-listed in <emphasis role="strong">composer.json</emphasis></simpara>
+listed in the <emphasis role="strong">composer.json</emphasis> file:</simpara>
+<screen>php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+php -r "if (hash_file('SHA384', 'composer-setup.php') === '544e09ee996cdf60ece3804abc52599c22b1f40f4323403c44d44fdfdd586475ca9813a858088ffbc1f233e9b180f061') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
+php composer-setup.php
+php -r "unlink('composer-setup.php');"</screen>
+<simpara>And use the command in the root directory:</simpara>
+<screen>php composer.phar install</screen>
 </section>
 <section id="_mysql">
 <title>MYSQL</title>
 <simpara>Install <emphasis role="strong">mysql-server</emphasis> and execute <emphasis role="strong">db_initialization.sql</emphasis> script on database, which can be found in <emphasis role="strong">ROOT_DIRECTORY/scripts</emphasis> folder.</simpara>
+<screen>sudo apt-get install mysql-server</screen>
 <simpara>Duplicate   <emphasis role="strong">ROOT_DIRECTORY/config/autoload/global.php.dist</emphasis> as <emphasis role="strong">global.php</emphasis> and fill in <emphasis role="strong">DB_NAME</emphasis> &amp; <emphasis role="strong">DB_HOST</emphasis> fields :</simpara>
 <programlisting language="php" linenumbering="unnumbered">'dsn'  =&gt; 'mysql:dbname=%%DB_NAME%%;host=%%DB_HOST%%'</programlisting>
 <simpara>Duplicate   <emphasis role="strong">ROOT_DIRECTORY/config/autoload/local.php.dist</emphasis> as <emphasis role="strong">local.php</emphasis> and fill in <emphasis role="strong">DB_USER</emphasis> &amp; <emphasis role="strong">DB_PASSWORD</emphasis> fields :</simpara>
@@ -58,7 +63,8 @@ listed in <emphasis role="strong">composer.json</emphasis></simpara>
         &lt;/IfModule&gt;
     &lt;/Directory&gt;
 &lt;/VirtualHost&gt;</screen>
-<simpara>In addition to that, you may need to edit your <emphasis role="strong">hosts</emphasis> file.</simpara>
+<simpara>In addition to that, you may need to edit your <emphasis role="strong">hosts</emphasis> file.
+You will find further informations about virtual hosts <ulink url="https://www.digitalocean.com/community/tutorials/how-to-set-up-apache-virtual-hosts-on-ubuntu-14-04-lts">here</ulink></simpara>
 </section>
 <section id="_accessing_the_application">
 <title>Accessing the application</title>
@@ -67,27 +73,27 @@ listed in <emphasis role="strong">composer.json</emphasis></simpara>
 <screen>`Login : "diagnostic@cases.lu"`
 
 `Password : "Diagnostic1!"`</screen>
+</section>
+<section id="_change_language">
+<title>Change language</title>
+<simpara>#TODO not right placeholder
+Diagnostic application is available in both french and english. Find the <emphasis role="strong">%%LANG%%</emphasis> field in</simpara>
+<screen>/ROOT_DIRECTORY/module/Diagnostic/config/module.config.php</screen>
+<simpara>and replace by either <emphasis role="strong">"en_EN"</emphasis> or <emphasis role="strong">"fr_FR"</emphasis></simpara>
 <simpara><emphasis>_</emphasis></simpara>
 </section>
 </section>
 <section id="_troubleshoot">
 <title>Troubleshoot</title>
-<section id="_language">
-<title>- Language</title>
-<simpara>#TODO not right placeholder
-Diagnostic application is available in both french and english. Find the <emphasis role="strong">%%LANG%%</emphasis> field in</simpara>
-<screen>/ROOT_DIRECTORY/module/Diagnostic/config/module.config.php</screen>
-<simpara>and replace by either <emphasis role="strong">"en_EN"</emphasis> or <emphasis role="strong">"fr_FR"</emphasis></simpara>
-</section>
 <section id="_403_forbidden">
-<title>- 403 Forbidden</title>
-<simpara>You may have cloned the repository outside the casual <literal>/var/www/</literal> directory and then change group owner of the directory. Set up adequate access rights by using :</simpara>
+<title>403 Forbidden</title>
+<simpara>You may have cloned the repository outside the casual <literal>/var/www/</literal> directory and/or changed group owner of the directory. Set up adequate access rights by using :</simpara>
 <screen>sudo chgrp -R www-data ../ROOT_DIRECTORY
 sudo chmod 2750 ../ROOT_DIRECTORY
 sudo chmod 2770 ../ROOT_DIRECTORY/data</screen>
 </section>
 <section id="_accessing_the_application_from_host">
-<title>- Accessing the application from host</title>
+<title>Accessing the application from host</title>
 <simpara>If you try to access the application over the network, just set up your virtual host accordingly and don&#8217;t forget to disable default web application by using :</simpara>
 <screen>sudo a2dissite 000-default.conf</screen>
 </section>

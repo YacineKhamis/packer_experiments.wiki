@@ -17,24 +17,20 @@
 <title>Diagnostic quick start guide</title>
 <section id="introduction">
 <title>Introduction</title>
-<simpara><emphasis role="strong">Diagnostic</emphasis> is an open source web-browser based application designed to help organizations assessing their level of security regarding to <emphasis role="strong">information security most common threats and vulnerabilities</emphasis>.</simpara>
-<simpara>The purpose of this document is to help users getting started quickly with Diagnostic through a <emphasis role="strong">ready-to-use virtual machine</emphasis> intended to be imported directly in <emphasis role="strong">your favorite virtualization tool</emphasis>.</simpara>
+<simpara>Your organization processes sensitive data every day. As a manager, you have an obligation to establish specific security procedures (behavioral, organizational and technical) to protect this data. Moreover, these procedures must address the fundamental principles of necessity and proportionality.
+Identifying the best measures and defining the level of effectiveness required for each measure is a highly complex task. The CASES Diagnostic supports you in this process.</simpara>
+<simpara>HOW?
+Using the dedicated questionnaire, this tool will help you :
++ Identify vulnerabilities.
++ Evaluate the security level of information systems.
++ Issue recommendations.</simpara>
 <section id="other_documents">
 <title>Other documents</title>
-<note>
-<itemizedlist><title>Here would you find further Diagnostic related documentation :</title>
-<listitem>
-<simpara>
-<ulink url="/tech-guide"><emphasis role="strong">Technical guide</emphasis></ulink>: Components installation walkthrough and troubleshoot section
-</simpara>
-</listitem>
-<listitem>
-<simpara>
-<ulink url="/user-guide"><emphasis role="strong">User guide</emphasis></ulink>: Complete Diagnostic available functionalities documentation
-</simpara>
-</listitem>
-</itemizedlist>
-</note>
+<informalexample>
+<simpara>Here would you find further Diagnostic related documentation :
+* <ulink url="/tech-guide"><emphasis role="strong">Technical guide</emphasis></ulink>: Components installation walkthrough and troubleshoot section
+* <ulink url="/user-guide"><emphasis role="strong">User guide</emphasis></ulink>: Complete Diagnostic available functionalities documentation</simpara>
+</informalexample>
 </section>
 </section>
 <section id="quick_start">
@@ -53,7 +49,7 @@ Make use of the <emphasis role="strong">installation scripts</emphasis> provided
 </itemizedlist>
 <section id="using_the_virtual_machine">
 <title>Using the Virtual Machine</title>
-<simpara>The aforementioned virtual machine has already been setup and provisioned with all application component in an Ubuntu Server XX.XX environment.</simpara>
+<simpara>The aforementioned virtual machine has already been setup and provisioned with all application component in an Ubuntu Server 17.04 environment.</simpara>
 <simpara>You can then import <emphasis role="strong">VM_Diagnostic.ova</emphasis> file in a virtualization tool which in our case will be VirtualBox.</simpara>
 <section id="virtual_machine_import">
 <title>Virtual machine import</title>
