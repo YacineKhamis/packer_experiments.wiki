@@ -12,26 +12,25 @@ necessity and proportionality. Identifying the best measures and
 defining the level of effectiveness required for each measure is a
 highly complex task. The CASES Diagnostic supports you in this process.
 
-HOW? Using the dedicated questionnaire, this tool will help you : +
-Identify vulnerabilities. + Evaluate the security level of information
-systems. + Issue recommendations.
+**HOW?**  
+Using the dedicated questionnaire, this tool will help you :
+
++ Identify vulnerabilities
++ Evaluate the security level of information systems
++ Issue recommendations
 
 ### Other documents
 
-Here would you find further Diagnostic related documentation : \*
-[**Technical guide**](/tech-guide): Components installation walkthrough
-and troubleshoot section \* [**User guide**](/user-guide): Complete
-Diagnostic available functionalities documentation
+Here would you find further Diagnostic related documentation :
+* [**Technical guide**](/tech-guide): Components installation walkthrough and troubleshoot section
+* [**User guide**](/user-guide): Complete Diagnostic available functionalities documentation
 
 Quick start
 -----------
 
--   Download [**VM\_Diagnostic.ova**](ovaFile) ready-to-use virtual
-    machine file which can be imported directly into a virtualization
-    tool
+-   Download [**VM\_Diagnostic.ova**](ovaFile) ready-to-use virtual machine file which can be imported directly into a virtualization tool
 
--   Make use of the **installation scripts** provided in the
-    [**Diagnostic repository**](repoLink)
+-   Make use of the **installation scripts** provided in the [**Diagnostic repository**](repoLink)
 
 ### Using the Virtual Machine
 
@@ -44,7 +43,7 @@ which in our case will be VirtualBox.
 
 #### Virtual machine import
 
-( File → Import Appliance )
+**( File → Import Appliance )**
 
 ![QS01\_import.PNG](images/QS01_import.PNG)
 
@@ -59,7 +58,7 @@ which in our case will be VirtualBox.
 When successfully imported the virtual machine, you now need to setup a
 Host Only Network Adapter for it in VirtualBox
 
-( File → Preferences → Network )
+**( File → Preferences → Network )**
 
 ![QS061.PNG](images/QS061.PNG)
 
@@ -101,13 +100,13 @@ Open your favorite browser and type in: <http://10.0.0.101>
 
 #### Default machine credentials
 
--   Diagnostic application: (<diagnostic@cases.lu>:Diagnostic1!)
+* Diagnostic application: (<diagnostic@cases.lu>:Diagnostic1!)
 
--   Virtual machine user: (diagnostic:diagnostic)
+* Virtual machine user: (diagnostic:diagnostic)
 
--   Mysql root user: (root:GENERATEDPASSWORD)
+* Mysql root user: (root:GENERATEDPASSWORD)
 
--   Mysql diagnostic user: (diagnostic:GENERATEDPASSWORD)
+* Mysql diagnostic user: (diagnostic:GENERATEDPASSWORD)
 
 ### Using the installation scripts
 
